@@ -4,6 +4,17 @@ Sistema Inteligente para la Gestión y Priorización de Incidencias de Soporte T
 
 SIGPI está organizado como un monorepo con un backend FastAPI y un frontend React. El backend concentra las reglas de negocio, persistencia y API; el frontend consume esos contratos para presentar la operación institucional.
 
+**NOTA
+
+Este repositorio es un fork cuyo repositorio original fue creado por, a quiénes corresponden todos los derechos:
+
+Jesús Iniesta Valverde
+Emmanuel Bernal
+Haide Sánchez
+Laura Rodríguez
+Consúltese en: https://github.com/Jesus-Iniesta/sigpi
+
+
 ## Stack
 
 - **Backend:** Python 3.14, FastAPI, SQLAlchemy, Alembic y PostgreSQL.
@@ -12,24 +23,18 @@ SIGPI está organizado como un monorepo con un backend FastAPI y un frontend Rea
 - **Gestor frontend:** pnpm `12.5.1`.
 
 
-# Proyecto-Escolar.-Soporte-técnico
+# Proyecto-Escolar
 
 ## Especificaciones de lo que se desea desarrollar:
 
 Sistema web para registrar, clasificar, priorizar y dar seguimiento a incidencias de soporte técnico del DTIC para la facultad de ingeniería. Proyecto escolar.
 
 •	Autenticación y roles: Login local para correos con terminación uaemex.mx. Roles con permisos (administrador, jefe de servicio, técnico, clasificador, auditor, solicitante). 
-
 •	Alta de solicitudes: Formulario del solicitante y registro asistido del técnico por teléfono o presencial (portal).
-
 •	Prioridad: Se calcula con la matriz urgencia x impacto (de la prioridad 1 a la 4).
-
 •	Clasificación automática: Propone categoría, urgencia e impacto por palabras clave y Naive Bayes en Python puro. Con confianza menos a 0.75 la solicitud va a la cola de revisión humana y cada corrección se guarda como ejemplo.
-
 •	Seguimiento: Bitácora, diagnóstico, iniciar, resolver y confirmar.
-
 •	Avisos: Notificaciones dentro de la app. 
-
 •	Administración y auditoria: Gestión de usuarios y bitácora de auditoría inmutable (triggers que bloquean cambios). 
 
 
