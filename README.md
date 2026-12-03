@@ -34,8 +34,8 @@ Sistema web para registrar, clasificar, priorizar y dar seguimiento a incidencia
 
 
 ## Como correrlo 
-1.  Descargue sigpi-main1211.zip
-2.  Descomprima el zip
+1.  Descargue el proyecto como .zip
+2.  Descomprima el .zip
 3.	Ubíquese en la raíz del proyecto
 4.	Corra en una máquina Linux 
   
@@ -55,7 +55,7 @@ Sistema web para registrar, clasificar, priorizar y dar seguimiento a incidencia
 
 
 
-
+## Alternativa
 
 
 
