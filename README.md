@@ -40,6 +40,8 @@ Sistema web para registrar, clasificar, priorizar y dar seguimiento a incidencia
 4.	Corra en una máquina Linux 
   
         docker compose up --build -d
+
+        Nota: esto puede tardar un poco, pero funciona
         
         docker compose exec backend alembic upgrade head
         
