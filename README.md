@@ -5,12 +5,14 @@ Sistema Inteligente para la Gestión y Priorización de Incidencias de Soporte T
 SIGPI está organizado como un monorepo con un backend FastAPI y un frontend React. El backend concentra las reglas de negocio, persistencia y API; el frontend consume esos contratos para presentar la operación institucional.
 
 
-**NOTA
+**NOTA**
+
 Este repositorio es un fork cuyo repositorio original fue creado por, a quiénes corresponden todos los derechos:
 - Jesús Iniesta Valverde
 - Emmanuel Bernal
 - Haide Sánchez
 - Laura Rodríguez
+
 Consúltese en: https://github.com/Jesus-Iniesta/sigpi
 
 
