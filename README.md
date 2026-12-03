@@ -54,11 +54,11 @@ Sistema web para registrar, clasificar, priorizar y dar seguimiento a incidencia
         Usuario normal: "email": "egarcia@uaemex.mx", "password": "ClaveSegura#2026"
 
 
+## -------------------------------------------------
+## -------------------------------------------------
+## -------------------------------------------------
 
 ## Alternativa
-
-
-
 
 
 
