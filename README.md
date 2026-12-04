@@ -53,7 +53,8 @@ Sistema web para registrar, clasificar, priorizar y dar seguimiento a incidencia
         
         docker compose exec backend python -m app.seeds all
 
-5.	Ingrese con el usuario dado en el correo 
+5. La aplicación queda disponible en http://localhost:5173
+6.	Ingrese con el usuario dado en el correo 
 
 
 
